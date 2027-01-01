@@ -13,7 +13,13 @@ I'm a full-stack engineer who cares about the whole path: finding the right prob
 
 ## Tools I use most
 
-TypeScript, React, Next.js, Node.js, GraphQL, Tailwind CSS, PostgreSQL, Python, Django, Docker, Kubernetes, Terraform, AWS, Google Cloud, GitHub Actions, Playwright, and Claude Code.
+- **Languages:** TypeScript, Python, SQL
+- **Frameworks:** React, Next.js, React Native, Expo, Node.js, NestJS, Astro, Hono, Django, Three.js
+- **Data and APIs:** PostgreSQL, Prisma, GraphQL
+- **Self-hosting:** Linux, Docker, Coolify, Traefik, Caddy, Cloudflare, Umami
+- **Cloud:** AWS, Google Cloud, Kubernetes, Terraform
+- **Shipping:** Stripe, GitHub Actions, Sentry, Playwright, Vitest
+- **AI:** Claude Code
 
 ## Find me
 

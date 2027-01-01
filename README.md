@@ -1,15 +1,13 @@
-# Hi, I'm Trevor Leeman 👋
+# Ten years ago I worked an IT help desk. Now I lead the team that builds MDLinx.
 
-I'm a senior software engineer and team lead in Seattle, WA. I lead the engineers who build [MDLinx](https://www.mdlinx.com), M3 USA's news site for physicians, and I still ship alongside them.
+I'm Trevor Leeman, a senior software engineer and team lead in Seattle. [MDLinx](https://www.mdlinx.com) is M3 USA's news site for physicians, and I still ship alongside the engineers I lead.
 
-I'm a full-stack engineer who cares about the whole path: finding the right problem, designing the experience, writing the code, and running it in production.
+## What I've shipped
 
-## What I work on
-
-- **Product engineering:** I built Medical Matchup, a daily medical puzzle game, end to end and had it in production within a month. Its loyal players have since tripled.
-- **AI agents:** I use Claude Code every day and direct agents that build and check their own work against standards I write. One drafts each new Medical Matchup puzzle for an editor to approve.
-- **Quality and speed:** I cut deploys from 47 minutes to 7, brought open security findings down by roughly 90%, and built an automated QA suite that took over the job of an outside testing contract.
-- **Self-hosting:** I set up, secure, and monitor my own Linux servers with Docker and Coolify. [My portfolio](https://www.trevorleeman.com) runs on one of them.
+- **From idea to production in a month.** I built Medical Matchup, a daily medical puzzle game, end to end. Its loyal players have since tripled.
+- **Deploys cut from 47 minutes to 7.** I also brought open security findings down by roughly 90% and built an automated QA suite that took over the job of an outside testing contract.
+- **AI agents that have to prove their work.** I use Claude Code every day to direct agents that build and check their own work against standards I write. One drafts each new Medical Matchup puzzle for an editor to approve.
+- **My own servers, run by me.** I set up, secure, and monitor them with Linux, Docker, and Coolify. [My portfolio](https://www.trevorleeman.com) runs on one.
 
 ## Tools I use most
 

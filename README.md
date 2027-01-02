@@ -18,7 +18,7 @@ I'm Trevor Leeman, a full-stack engineer in Seattle who builds products end to e
 - **Self-hosting:** Linux, Docker, Coolify, Traefik, Caddy, Cloudflare, Umami
 - **Cloud:** AWS, Google Cloud, Kubernetes, Terraform
 - **Shipping:** Stripe, GitHub Actions, Sentry, Playwright, Vitest
-- **AI:** Claude Code
+- **AI:** Claude Code, Codex
 
 ## Find me
 

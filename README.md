@@ -1,26 +1,19 @@
 [![Full-stack engineer. Agents included. Five small batteries cheer as they plug in a big one.](agents-included.png)](https://www.trevorleeman.com)
 
-I'm Trevor Leeman, a full-stack engineer in Seattle who builds products end to end and directs AI agents that prove their work. I'm a senior software engineer and team lead at M3 USA, where I lead the engineers who build [MDLinx](https://www.mdlinx.com), a news site for physicians, and still ship alongside them.
+I'm **Trevor Leeman**, a senior software engineer and team lead at M3 USA in Seattle. I lead the team behind [MDLinx](https://www.mdlinx.com), a news site for physicians. I still write code alongside the engineers I lead.
 
-## What I've shipped
+[Portfolio](https://www.trevorleeman.com) · [LinkedIn](https://www.linkedin.com/in/trevor-leeman) · [Portfolio source](https://github.com/TrevorLeeman/trevorleeman.com)
 
-- **From idea to production in a month.** I built Medical Matchup, a daily medical puzzle game, end to end. Its loyal players have since tripled, and two new ad units monetize it.
-- **A team that builds with AI.** I moved my team to Claude Code, from the budget proposal to the leadership demo. I also cut AI content generation time in half, and I build agents that test their own work and bring me proof.
-- **Products that close deals.** I spearheaded an interactive chat product that unlocked high six figures in deals. I also shipped a medical quiz on a fixed deadline, which protected a pre-sold sponsorship.
-- **Deploys cut from 47 minutes to 7.** I also brought open security findings down by roughly 90% and built an automated QA suite that replaced an outside testing contract.
-- **The whole stack, down to the server.** I started in IT support, and today I handle everything from product design and frontend to databases and infrastructure. I set up, secure, and monitor my own Linux servers, and [my portfolio](https://www.trevorleeman.com) runs on one.
+## What I've shipped at MDLinx
 
-## Tools I use most
+- **Medical Matchup.** I took a daily medical puzzle from idea to production in a month. An AI agent drafts each puzzle and an editor approves it. The number of loyal players has since tripled.
+- **Interactive chat.** I led development of a chat experience that helped close deals worth high six figures.
+- **Faster releases.** I cut deployment time from 47 minutes to 7 and built an automated QA suite that replaced an outside testing contract.
 
-- **Languages:** TypeScript, Python, SQL
-- **Frameworks:** React, Next.js, React Native, Expo, Node.js, NestJS, Astro, Hono, Django, Three.js
-- **Data and APIs:** PostgreSQL, Prisma, GraphQL
-- **Self-hosting:** Linux, Docker, Coolify, Traefik, Caddy, Cloudflare, Umami
-- **Cloud:** AWS, Google Cloud, Kubernetes, Terraform
-- **Shipping:** Stripe, GitHub Actions, Sentry, Playwright, Vitest
-- **AI:** Claude Code, Codex
+## How I work
 
-## Find me
+My first job in IT was on the help desk. That's where I learned to ask what someone was trying to do before deciding what to fix.
 
-- Portfolio: [www.trevorleeman.com](https://www.trevorleeman.com)
-- LinkedIn: [linkedin.com/in/trevor-leeman](https://www.linkedin.com/in/trevor-leeman)
+I brought Claude Code to the team, from the budget proposal through the leadership demo. When I hand work to an agent, I ask it to test the change and show me the results.
+
+I work mostly in **TypeScript, React, Next.js, Node.js, Python and PostgreSQL**. I also run my own Linux servers, including the one that serves my portfolio.

@@ -1,6 +1,6 @@
-# Ten years ago I worked an IT help desk. Now I lead the team that builds MDLinx.
+[![Full-stack engineer. Agents included. Five small batteries cheer as they plug in a big one.](agents-included.png)](https://www.trevorleeman.com)
 
-I'm Trevor Leeman, a senior software engineer and team lead in Seattle. [MDLinx](https://www.mdlinx.com) is M3 USA's news site for physicians, and I still ship alongside the engineers I lead.
+I'm Trevor Leeman, a full-stack engineer in Seattle who builds products end to end and directs AI agents that prove their work. I'm a senior software engineer and team lead at M3 USA, where I lead the engineers who build [MDLinx](https://www.mdlinx.com), a news site for physicians, and still ship alongside them.
 
 ## What I've shipped
 
